@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://contactfort.com/sitemap.xml
