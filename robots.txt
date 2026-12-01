@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+Disallow: /assets/video/play-fgs-demo.mp4
 Sitemap: https://contactfort.com/sitemap.xml
